@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.workbuddy/
+digitized/
+output/
+dist/
+*.token
+*.key
+.env
